@@ -1,0 +1,259 @@
+/* Author: Student C - Global styling & TU Dublin theme */
+
+/* ==== TU DUBLIN COLOUR PALETTE (requested) ====
+   #004e72
+   #0098a6
+   #004461
+   #004662  (main deep blue)
+   #ffffff
+*/
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+/* Brand colour usage */
+.brand-text-primary,
+.title-accent {
+  color: #004662;
+}
+
+/* Primary buttons */
+.btn-primary,
+.btn-primary:visited {
+  background-color: #004662;
+  border-color: #004662;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #004461;
+  border-color: #004461;
+}
+
+/* Accessibility focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #004662;
+  outline-offset: 2px;
+}
+
+/* Navbar active link */
+.navbar .nav-link.active {
+  color: #004662;
+  border-bottom: 2px solid #0098a6;
+}
+
+/* ===== HERO & FOOTER GRADIENT ===== */
+.gradient-background {
+  background: linear-gradient(
+    135deg,
+    #004662 0%,
+    #004e72 35%,
+    #0098a6 100%
+  );
+}
+
+/* HERO */
+#heroshot {
+  color: #ffffff;
+}
+
+.hero-kicker {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+/* Hero images inside the slideshow */
+.hero-image {
+  height: 420px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Keep the rounded corners on the carousel container instead */
+.hero-carousel .carousel-inner {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+/* On small screens, make the hero a bit shorter */
+@media (max-width: 576px) {
+  .hero-image {
+    height: 280px;
+  }
+}
+
+/* Hero chips */
+.hero-chips .bg-hero-chip {
+  background: rgba(255, 255, 255, 0.17);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+/* SECTION LABELS */
+.section-label {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border-radius: 999px;
+  background-color: #e0f1f4;
+  color: #004662;
+}
+
+/* SOFT BACKGROUNDS */
+.benefits-background {
+  background: radial-gradient(circle at top left, #f0f7fa 0, #ffffff 55%, #e6f5f6 100%);
+}
+
+.engagement-background {
+  background-color: #ffffff;
+}
+
+.hero-image {
+  height: 420px;
+  width: 100%;
+  object-fit: contain;  /* show entire image */
+  background-color: transparent; /* fills empty space if needed */
+}
+
+/* BENEFIT CARDS */
+.benefit-card {
+  border-radius: 1.25rem;
+  padding: 1.75rem 1.5rem;
+  background: #ffffff;
+  box-shadow: 0 1rem 2.5rem rgba(15, 23, 42, 0.12);
+  border-top: 4px solid #0098a6;
+}
+
+/* Icon circle for benefits */
+.icon-circle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #004e72, #0098a6);
+  color: #ffffff;
+}
+
+/* TESTIMONIAL CARDS */
+.testimonial-card {
+  border-radius: 1.5rem;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 1.2rem 2.8rem rgba(15, 23, 42, 0.12);
+  position: relative;
+  border-left: 4px solid #0098a6;
+}
+
+.testimonial-card blockquote {
+  font-size: 0.98rem;
+  color: #111827;
+}
+
+.testimonial-icon {
+  position: absolute;
+  top: -1.1rem;
+  left: 1.5rem;
+  font-size: 1.6rem;
+  color: #0098a6;
+}
+
+/* ENGAGEMENT TILE GRID (new section) */
+.engagement-grid {
+  row-gap: 1.5rem;
+}
+
+.engagement-tile {
+  border-radius: 1.5rem;
+  padding: 2rem 1.75rem;
+  color: #ffffff;
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 1.2rem 2.8rem rgba(15, 23, 42, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.engagement-tile:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1.6rem 3.2rem rgba(15, 23, 42, 0.28);
+}
+
+.tile-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Colour variants roughly inspired by client site */
+.tile-red    { background-color: #b6323b; }
+.tile-navy   { background-color: #004e72; }
+.tile-green  { background-color: #2d6f5a; }
+.tile-blue   { background-color: #2958a5; }
+.tile-purple { background-color: #4a2c7a; }
+.tile-lilac  { background-color: #6f68b8; }
+.tile-pink   { background-color: #b2285f; }
+.tile-teal   { background-color: #007f8f; }
+
+.engagement-arrow {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.engagement-arrow .material-icons {
+  font-size: 1.9rem;
+}
+
+/* CONTACT FORM LABELS */
+.contact-form .form-label {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.75rem;
+  color: #004662;
+}
+
+/* FOOTER */
+footer {
+  font-size: 0.85rem;
+}
+
+.social-links a {
+  opacity: 0.9;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.social-links a:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+/* Small screen tweaks */
+@media (max-width: 576px) {
+  #heroshot {
+    text-align: center;
+  }
+
+  .hero-image {
+    max-height: 320px;
+    margin-top: 1rem;
+  }
+
+  .testimonial-card {
+    padding: 1.6rem 1.4rem;
+  }
+}
+
+.hero-carousel .carousel-inner {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
